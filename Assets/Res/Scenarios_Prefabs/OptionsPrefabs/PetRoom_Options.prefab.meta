@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ee5aff0cc9de7c94a819d2cd1b950797
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Scenarios_Prefabs/OptionsPrefabs/PetRoom_Options.prefab
+  uploadId: 754163

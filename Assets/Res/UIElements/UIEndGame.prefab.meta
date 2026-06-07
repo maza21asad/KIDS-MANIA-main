@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7d0af39f75d29364a8b0388bad0e663a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/UIElements/UIEndGame.prefab
+  uploadId: 754163

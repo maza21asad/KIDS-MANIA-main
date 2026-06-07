@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 109d67426703af049a63a334c6314ecd
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/LanguageManager/Components/LanguageButton.cs
+  uploadId: 754163

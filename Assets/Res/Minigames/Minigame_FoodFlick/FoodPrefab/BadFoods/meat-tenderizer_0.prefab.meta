@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 386b1cafc13ff284c9560568e3b79cf8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/BadFoods/meat-tenderizer_0.prefab
+  uploadId: 754163

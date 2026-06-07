@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 89ea6a4cccd0cdc42aea7ee403945d3b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/LanguageManager/LanguageManager.prefab
+  uploadId: 754163

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 052eb71dab4098d49878a0817fb9bd68
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/UIElements/FoodFridgeEntry.prefab
+  uploadId: 754163

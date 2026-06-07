@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dd6553c61a773ab4b8b5757d6b12621d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/VFX/Shine/ShineParticle.prefab
+  uploadId: 754163

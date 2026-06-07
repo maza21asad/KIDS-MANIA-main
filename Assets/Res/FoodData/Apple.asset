@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81cf5924917f8124181d6d158bc9924f, type: 3}
+  m_Name: Apple
+  m_EditorClassIdentifier: 
+  foodId: 0
+  foodIcon: {fileID: 21300000, guid: 4444a4135efbf624f9c9ebd1913aa15e, type: 3}
+  foodName:
+  - LanguageId: en
+    Translate: Apple
+  - LanguageId: pt
+    Translate: "Ma\xE7\xE3"
+  - LanguageId: zh
+    Translate: "\u82F9\u679C"
+  - LanguageId: ja
+    Translate: "\u308A\u3093\u3054"
+  - LanguageId: ko
+    Translate: "\uC0AC\uACFC"
+  foodDescription:
+  - LanguageId: en
+    Translate: Food for pets
+  - LanguageId: pt
+    Translate: Alimento para pets
+  - LanguageId: zh
+    Translate: "\u5BA0\u7269\u98DF\u54C1"
+  - LanguageId: ja
+    Translate: "\u30DA\u30C3\u30C8\u7528\u306E\u98DF\u3079\u7269"
+  - LanguageId: ko
+    Translate: "\uBC18\uB824\uB3D9\uBB3C\uC6A9 \uBA39\uC774"
+  currencyId: GO
+  price: 1
+  petStats:
+    Health: 2
+    Energy: 2
+    Hunger: 2
+    Hygiene: 0
+    Humor: 1
+    BodyFat: -1
+  preferences:
+  - petId: 0
+    preference: 2
+  - petId: 1
+    preference: 2
+  - petId: 2
+    preference: 2

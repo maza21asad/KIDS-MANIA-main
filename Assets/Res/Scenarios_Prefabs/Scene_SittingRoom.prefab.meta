@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7b670938093d3c64dade02f4b2a07248
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Scenarios_Prefabs/Scene_SittingRoom.prefab
+  uploadId: 754163

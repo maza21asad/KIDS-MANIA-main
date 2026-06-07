@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5ee0b98fbecb11e4cb1a1d1eec87041e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_Jump/Platforms/Plat_Prefabs/Plat_Ice_2_Pref.prefab
+  uploadId: 754163

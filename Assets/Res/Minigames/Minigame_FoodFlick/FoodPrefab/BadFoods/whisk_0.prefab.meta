@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 52a92db7eb8a1c0498a1537cce8540b5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/BadFoods/whisk_0.prefab
+  uploadId: 754163

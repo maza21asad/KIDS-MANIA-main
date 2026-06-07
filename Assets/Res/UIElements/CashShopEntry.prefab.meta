@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5820ad097f8cc2649bdf6ca74d0a10e3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/UIElements/CashShopEntry.prefab
+  uploadId: 754163

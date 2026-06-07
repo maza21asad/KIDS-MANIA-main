@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ccec8ec025fa440449c7cafbd8bc2954
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/BonusesEffects/VFX_Rocket_UpDown.prefab
+  uploadId: 754163

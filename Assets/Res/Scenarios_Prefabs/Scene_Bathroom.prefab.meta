@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3962788dccb924f45b782c35159f527f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Scenarios_Prefabs/Scene_Bathroom.prefab
+  uploadId: 754163

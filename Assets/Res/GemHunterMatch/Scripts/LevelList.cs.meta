@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 8daad1c390cfafd46a446aa183f9518b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Scripts/LevelList.cs
+  uploadId: 754163

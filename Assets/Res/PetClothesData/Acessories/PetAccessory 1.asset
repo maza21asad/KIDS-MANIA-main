@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eb4c45be2758fd4a931cf01ca2c5713, type: 3}
+  m_Name: PetAccessory 1
+  m_EditorClassIdentifier: 
+  itemId: Red_hairbow
+  itemIcon: {fileID: 7419298701446465570, guid: d47db63c1f07a3647bc14e6731f4ed46, type: 3}
+  itemName:
+  - LanguageId: en
+    Translate: Hair Bow Red
+  - LanguageId: pt
+    Translate: "La\xE7o Vermelho"
+  - LanguageId: zh
+    Translate: "\u7EA2\u8272\u53D1\u9970"
+  - LanguageId: ja
+    Translate: "\u8D64\u3044\u30D8\u30A2\u30EA\u30DC\u30F3"
+  - LanguageId: ko
+    Translate: "\uBE68\uAC04 \uBA38\uB9AC \uB9AC\uBCF8"
+  itemDescription:
+  - LanguageId: en
+    Translate: Add a hair bow to your pet
+  - LanguageId: pt
+    Translate: "Adicione la\xE7o de cabelo no seu pet"
+  - LanguageId: zh
+    Translate: "\u7ED9\u4F60\u7684\u5BA0\u7269\u6234\u4E0A\u53D1\u9970"
+  - LanguageId: ja
+    Translate: "\u30DA\u30C3\u30C8\u306B\u30D8\u30A2\u30EA\u30DC\u30F3\u3092\u3064\u3051\u3088\u3046"
+  - LanguageId: ko
+    Translate: "\uBC18\uB824\uB3D9\uBB3C\uC5D0\uAC8C \uBA38\uB9AC \uB9AC\uBCF8\uC744
+      \uB2EC\uC544\uC8FC\uC138\uC694"
+  currencyId: GO
+  itemPrice: 50
+  overridePetColor: 0
+  overrideColor: {r: 0.03773582, g: 0.03773582, b: 0.03773582, a: 1}
+  clothBuyType: 0
+  clothSlotType: accessories

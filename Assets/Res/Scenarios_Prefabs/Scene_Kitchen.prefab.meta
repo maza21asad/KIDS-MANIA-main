@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 337c5c0bf73b9e84e8623552d876ba03
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Scenarios_Prefabs/Scene_Kitchen.prefab
+  uploadId: 754163

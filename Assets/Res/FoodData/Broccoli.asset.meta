@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b85d31b968a9b4b429204954a2472dc1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/FoodData/Broccoli.asset
+  uploadId: 754163

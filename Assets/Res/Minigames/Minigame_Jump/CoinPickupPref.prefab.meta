@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9e2208522c7e01f458f57c8b004e0106
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_Jump/CoinPickupPref.prefab
+  uploadId: 754163

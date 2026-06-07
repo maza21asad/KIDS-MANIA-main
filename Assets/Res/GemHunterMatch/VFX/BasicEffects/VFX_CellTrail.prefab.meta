@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 021bbf96a19906642a0e41fb58b29fc4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/BasicEffects/VFX_CellTrail.prefab
+  uploadId: 754163

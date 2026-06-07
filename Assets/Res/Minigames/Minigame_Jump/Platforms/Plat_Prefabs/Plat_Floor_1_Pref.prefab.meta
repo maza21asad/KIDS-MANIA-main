@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ca2ec09942732314b83276c55108f1dd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_Jump/Platforms/Plat_Prefabs/Plat_Floor_1_Pref.prefab
+  uploadId: 754163

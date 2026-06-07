@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7f8d3224784748646bfc89576367152d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/GoodFoods/burger-double.prefab
+  uploadId: 754163

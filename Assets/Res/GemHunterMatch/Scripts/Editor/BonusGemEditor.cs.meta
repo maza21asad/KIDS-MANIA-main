@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a11301cbef927594895c9e14489fa6ce
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Scripts/Editor/BonusGemEditor.cs
+  uploadId: 754163

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: bfc2ee1bfc41a5741b97a4faa935eb00
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Jump/PlatformPingPong.cs
+  uploadId: 754163

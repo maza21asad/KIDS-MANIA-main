@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bc85865f390c157489fcb897c6f57e82
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Scenarios_Prefabs/ToolsPrefabs/Tool_Food.prefab
+  uploadId: 754163

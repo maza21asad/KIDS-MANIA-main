@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a8dd72240b333f945a93f86213b73ff1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Font/NotoSansCJK/Rude_NotoSans-Bold SDF.asset
+  uploadId: 754163

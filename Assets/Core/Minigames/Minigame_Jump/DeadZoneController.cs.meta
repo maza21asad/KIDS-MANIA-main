@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 968cdce4753bfb04c96b3a43a845cff4
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Jump/DeadZoneController.cs
+  uploadId: 754163

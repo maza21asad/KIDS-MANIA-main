@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 60804e6e5f7c0574fa9b923e29f324b7
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Food/CoinPickupFood.cs
+  uploadId: 754163

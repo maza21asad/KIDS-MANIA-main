@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 10faa5cc2951e55499979d7e553cee64
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/FoodData/Sandwich.asset
+  uploadId: 754163

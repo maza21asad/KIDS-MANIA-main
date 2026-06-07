@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 9225b8a32cc020745bde58a8a3171da6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/LanguageManager/LanguageAudioManager.cs
+  uploadId: 754163

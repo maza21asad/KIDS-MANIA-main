@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ba028e2f8b11fd941b16685f33533118
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/FoodData/Cabbage.asset
+  uploadId: 754163

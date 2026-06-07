@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2e55cb947aa8c0439fe6724e17e5564, type: 3}
+  m_Name: Yellow_Pet
+  m_EditorClassIdentifier: 
+  petId: 4
+  petIcon: {fileID: 21300000, guid: c4f6d3144291cfb4eb5399e0e7356d2f, type: 3}
+  scale: {x: 0.5, y: 0.9, z: 0.5}
+  petName:
+  - LanguageId: en
+    Translate: Reddy
+  petDescription:
+  - LanguageId: 
+    Translate: 
+  petStats:
+    Health: 100
+    Energy: 100
+    Hunger: 100
+    Hygiene: 100
+    Humor: 100
+    BodyFat: 100
+  petModel: {fileID: 5662987566149605770, guid: 2b74313fe1f947747bd5156fa8e32c68, type: 3}

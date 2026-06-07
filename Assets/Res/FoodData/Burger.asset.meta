@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bfcce126d99215c498163b05da87ae71
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/FoodData/Burger.asset
+  uploadId: 754163

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: f1659a5d020ff374c8e13ea0767c70f4
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Pet/PetTouchHandler.cs
+  uploadId: 754163

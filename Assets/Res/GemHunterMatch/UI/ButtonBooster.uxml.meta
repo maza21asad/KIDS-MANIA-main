@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 483e68b0bf3854fa9a2ad52f310c7ade
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 13804, guid: 0000000000000000e000000000000000, type: 0}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/UI/ButtonBooster.uxml
+  uploadId: 754163

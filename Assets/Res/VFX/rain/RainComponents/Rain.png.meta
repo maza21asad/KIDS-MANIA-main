@@ -1,0 +1,469 @@
+fileFormatVersion: 2
+guid: b9e03ccf67e152a4d8b6a8735ca0d9e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8371938986527376862
+    second: Rain_0
+  - first:
+      213: -172499247755040552
+    second: Rain_1
+  - first:
+      213: -8140093697600284203
+    second: Rain_2
+  - first:
+      213: 3633252413776573961
+    second: Rain_3
+  - first:
+      213: 6103521314016889180
+    second: Rain_4
+  - first:
+      213: 6199326700038869260
+    second: Rain_5
+  - first:
+      213: -6680489296809234488
+    second: Rain_6
+  - first:
+      213: 2664539089079412371
+    second: Rain_7
+  - first:
+      213: 2986716631898656650
+    second: Rain_8
+  - first:
+      213: 2382756871514235335
+    second: Rain_9
+  - first:
+      213: -1855141304922281364
+    second: Rain_10
+  - first:
+      213: -3541532814589174966
+    second: Rain_11
+  - first:
+      213: -4684735564757345661
+    second: Rain_12
+  - first:
+      213: -316266325813103833
+    second: Rain_13
+  - first:
+      213: 677713049830509135
+    second: Rain_14
+  - first:
+      213: 183223414660576445
+    second: Rain_15
+  - first:
+      213: -3034268019633045711
+    second: Rain_16
+  - first:
+      213: 2590950064830438054
+    second: Rain_17
+  - first:
+      213: 7217306314338738003
+    second: Rain_18
+  - first:
+      213: -8570432818339535448
+    second: Rain_19
+  - first:
+      213: -239428520481928798
+    second: Rain_20
+  - first:
+      213: 4234806127571231055
+    second: Rain_21
+  - first:
+      213: -243107269519476967
+    second: Rain_22
+  - first:
+      213: 7120368973524797860
+    second: Rain_23
+  - first:
+      213: -5781035735916112124
+    second: Rain_24
+  - first:
+      213: -7637748922133175373
+    second: Rain_25
+  - first:
+      213: -2771753842766645712
+    second: Rain_26
+  - first:
+      213: -5665353027992893403
+    second: Rain_27
+  - first:
+      213: 2523644634535372800
+    second: Rain_28
+  - first:
+      213: 5284466397172489317
+    second: Rain_29
+  - first:
+      213: -984713212497728654
+    second: Rain_30
+  - first:
+      213: 7025878308744395748
+    second: Rain_31
+  - first:
+      213: 6882881205318422614
+    second: Rain_32
+  - first:
+      213: -4014014152897825053
+    second: Rain_33
+  - first:
+      213: -3301471160947903108
+    second: Rain_34
+  - first:
+      213: 6954448731949676857
+    second: Rain_35
+  - first:
+      213: 797516945074260718
+    second: Rain_36
+  - first:
+      213: 194299904649381307
+    second: Rain_37
+  - first:
+      213: -86756536540435827
+    second: Rain_38
+  - first:
+      213: -2836423808448758076
+    second: Rain_39
+  - first:
+      213: 4486096671288023300
+    second: Rain_40
+  - first:
+      213: 1341036184402577681
+    second: Rain_41
+  - first:
+      213: -5061704451551593066
+    second: Rain_42
+  - first:
+      213: 149640231842275747
+    second: Rain_43
+  - first:
+      213: -803192055847508617
+    second: Rain_44
+  - first:
+      213: 7101184134426754493
+    second: Rain_45
+  - first:
+      213: 1248984676240078424
+    second: Rain_46
+  - first:
+      213: 8294452606195387007
+    second: Rain_47
+  - first:
+      213: -5505291425916226672
+    second: Rain_48
+  - first:
+      213: -6737443094226890755
+    second: Rain_49
+  - first:
+      213: -6626997267026292781
+    second: Rain_50
+  - first:
+      213: 2574855729882755699
+    second: Rain_51
+  - first:
+      213: -3012875222401084236
+    second: Rain_52
+  - first:
+      213: 4251589016679875531
+    second: Rain_53
+  - first:
+      213: -7180796922027794739
+    second: Rain_54
+  - first:
+      213: 7419902898722210686
+    second: Rain_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rain_0
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 704
+        width: 187
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2033209f984932b479ec22a0a40d89ce
+      internalID: -1157746774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain_1
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 704
+        width: 187
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376934e3086d492449e0af90d3283d36
+      internalID: 1216781902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain_2
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 704
+        width: 187
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8abd0185743da34eaf4e2cb2a178739
+      internalID: -481149289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain_3
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 90
+        width: 187
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1865609f14b119469be2cb7b1fb1db8
+      internalID: -1696449492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain_4
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 91
+        width: 187
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5096434bf1575d146a05580aae381a13
+      internalID: -155224182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rain_5
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 92
+        width: 187
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4827fbbcfda276438c94f871753a245
+      internalID: 2062244406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e4fe8bb6bef02b64db378eed5e1f2894
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rain_0: -1157746774
+      Rain_1: 1216781902
+      Rain_2: -481149289
+      Rain_3: -1696449492
+      Rain_4: -155224182
+      Rain_5: 2062244406
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/VFX/rain/RainComponents/Rain.png
+  uploadId: 754163

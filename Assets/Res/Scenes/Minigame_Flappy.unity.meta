@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ec163b4eb82fda641953f6e350c97d6f
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Scenes/Minigame_Flappy.unity
+  uploadId: 754163

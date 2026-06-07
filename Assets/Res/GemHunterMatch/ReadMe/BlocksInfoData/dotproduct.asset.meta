@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f8147e4f4200049e598accc78cad111a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/ReadMe/BlocksInfoData/dotproduct.asset
+  uploadId: 754163

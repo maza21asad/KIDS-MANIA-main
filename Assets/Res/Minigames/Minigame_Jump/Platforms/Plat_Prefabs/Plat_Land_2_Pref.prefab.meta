@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 80a3a3a5ad5df314f9202a3d7a6246a2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_Jump/Platforms/Plat_Prefabs/Plat_Land_2_Pref.prefab
+  uploadId: 754163

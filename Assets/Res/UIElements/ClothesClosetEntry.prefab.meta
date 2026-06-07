@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 04179ff5e36783548881df0f4cc7e01c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/UIElements/ClothesClosetEntry.prefab
+  uploadId: 754163

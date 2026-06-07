@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 48162f02df7c2e84cac84f3e062de02d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_FlappyPet/ScoreTrigger.cs
+  uploadId: 754163

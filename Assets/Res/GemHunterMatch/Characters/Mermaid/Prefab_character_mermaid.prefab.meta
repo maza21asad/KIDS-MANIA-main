@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: baa9be943708daf48a91817c1ceee942
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Characters/Mermaid/Prefab_character_mermaid.prefab
+  uploadId: 754163

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 51e240c49fc94504990e34d49a5a0b3f
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Food/StageDefinitionFoodFlick.cs
+  uploadId: 754163

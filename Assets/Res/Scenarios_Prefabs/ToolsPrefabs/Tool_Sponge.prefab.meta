@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c3ae9e857ddb63845a248ba5e2f82e6b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Scenarios_Prefabs/ToolsPrefabs/Tool_Sponge.prefab
+  uploadId: 754163

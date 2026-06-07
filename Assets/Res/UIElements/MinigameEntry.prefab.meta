@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 06b796683f4f60247ad5f7c3e19b2618
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/UIElements/MinigameEntry.prefab
+  uploadId: 754163

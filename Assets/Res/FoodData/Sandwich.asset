@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81cf5924917f8124181d6d158bc9924f, type: 3}
+  m_Name: Sandwich
+  m_EditorClassIdentifier: 
+  foodId: 10
+  foodIcon: {fileID: 21300000, guid: 5358c02302275d246be2d4085ae7eddc, type: 3}
+  foodName:
+  - LanguageId: en
+    Translate: Sandwich
+  - LanguageId: pt
+    Translate: "Sandu\xEDche"
+  - LanguageId: zh
+    Translate: "\u4E09\u660E\u6CBB"
+  - LanguageId: ja
+    Translate: "\u30B5\u30F3\u30C9\u30A4\u30C3\u30C1"
+  - LanguageId: ko
+    Translate: "\uC0CC\uB4DC\uC704\uCE58"
+  foodDescription:
+  - LanguageId: en
+    Translate: Food for pets
+  - LanguageId: pt
+    Translate: Alimento para pets
+  - LanguageId: zh
+    Translate: "\u5BA0\u7269\u98DF\u54C1"
+  - LanguageId: ja
+    Translate: "\u30DA\u30C3\u30C8\u7528\u306E\u98DF\u3079\u7269"
+  - LanguageId: ko
+    Translate: "\uBC18\uB824\uB3D9\uBB3C\uC6A9 \uBA39\uC774"
+  currencyId: GO
+  price: 20
+  petStats:
+    Health: 10
+    Energy: 10
+    Hunger: 10
+    Hygiene: 0
+    Humor: 10
+    BodyFat: -10
+  preferences:
+  - petId: 0
+    preference: 0
+  - petId: 1
+    preference: 2
+  - petId: 2
+    preference: 0

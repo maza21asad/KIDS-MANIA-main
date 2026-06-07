@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51e240c49fc94504990e34d49a5a0b3f, type: 3}
+  m_Name: StageFood 8
+  m_EditorClassIdentifier: 
+  spawnRate: 0.4
+  maxMissed: 10
+  scoreThreshold: 50
+  goodFoodPrefabs:
+  - {fileID: 6244112052771932830, guid: da352b4bb02cee0408995e7f8fd2c5ee, type: 3}
+  - {fileID: 3163864718595327390, guid: 1a735ded830bd3e42b01c5791d31b86f, type: 3}
+  - {fileID: 3144024666765207470, guid: 38fda91f8d3bb484e9344045dde1c82d, type: 3}
+  - {fileID: 7894704397566429971, guid: 1a88f32853689da4ab4184193b2587d2, type: 3}
+  - {fileID: 4028397522480123118, guid: 7f8d3224784748646bfc89576367152d, type: 3}
+  - {fileID: 8219872571053025867, guid: 47c128f2b4cc2544c950331c48912acb, type: 3}
+  - {fileID: 6768202306385109985, guid: 41dc247f9762cc345896bccfa6ce9ec8, type: 3}
+  - {fileID: 5285757327905028626, guid: 693574af68d2e1a4fbd41a4b84d599a7, type: 3}
+  - {fileID: 4896429420844586814, guid: e57bbb462de3373409fd1151a16459f9, type: 3}
+  - {fileID: 1147913195789720221, guid: a109e969bcb43044880028bcb575b6b5, type: 3}
+  - {fileID: 1678446001949169527, guid: 630cbc680e6e58f45a511a582775e85d, type: 3}
+  - {fileID: 733631139747656868, guid: 7ad8a5a835054584ab9b83fd1cb8915c, type: 3}
+  badFoodPrefabs:
+  - {fileID: 4445621910581319916, guid: cbb7eaba65e206a478c3c1f4d17abd3b, type: 3}
+  - {fileID: 8141427748711482956, guid: 186e825da3a0bce4bb5c9ba23aa1be97, type: 3}
+  - {fileID: 5626013360587936762, guid: 3f20834fb533dfb46a82e837ec345a0e, type: 3}
+  - {fileID: 3509735276121374137, guid: 52a92db7eb8a1c0498a1537cce8540b5, type: 3}
+  - {fileID: 5232206297042301629, guid: 1faa499971751b54c80149af6a750af5, type: 3}
+  - {fileID: 7002488679742388541, guid: 5e7c8d9648e4235448e3363ed4ec8301, type: 3}
+  - {fileID: 5021905080899777894, guid: c083f084f5c0a4e4c80a4870e123bae8, type: 3}
+  - {fileID: 5438711664707916602, guid: 386b1cafc13ff284c9560568e3b79cf8, type: 3}
+  coinPrefab: {fileID: 2906739688226880588, guid: fcd6f8fe778c73040a75eba3f16f825e, type: 3}
+  coinChance: 0.18
+  badFoodChance: 0.32

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6823a4bfd27e4b143825c02b5b2d252c
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Font/NotoSansCJK/Sources/Range/KR_Korean-Hangul.txt
+  uploadId: 754163

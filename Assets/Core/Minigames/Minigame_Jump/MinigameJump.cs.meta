@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 35fb7ee557b3b7543842936fc93312ff
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Jump/MinigameJump.cs
+  uploadId: 754163

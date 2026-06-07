@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8cc6bc4f5802b33419a96e85fb84e771
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Prefabs/GemYellow.prefab
+  uploadId: 754163

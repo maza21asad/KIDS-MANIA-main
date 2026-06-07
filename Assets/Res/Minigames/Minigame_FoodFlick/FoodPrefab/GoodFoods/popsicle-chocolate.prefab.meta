@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e57bbb462de3373409fd1151a16459f9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/GoodFoods/popsicle-chocolate.prefab
+  uploadId: 754163

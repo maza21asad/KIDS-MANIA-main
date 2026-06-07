@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eb4c45be2758fd4a931cf01ca2c5713, type: 3}
+  m_Name: PetHat 5
+  m_EditorClassIdentifier: 
+  itemId: Green_hat
+  itemIcon: {fileID: 5475830128525870413, guid: 727e4de306cac814d8f05e00736b7aa4, type: 3}
+  itemName:
+  - LanguageId: en
+    Translate: Top Hat Green
+  - LanguageId: pt
+    Translate: "Chap\xE9u Verde"
+  - LanguageId: zh
+    Translate: "\u7EFF\u8272\u793C\u5E3D"
+  - LanguageId: ja
+    Translate: "\u7DD1\u306E\u30B7\u30EB\u30AF\u30CF\u30C3\u30C8"
+  - LanguageId: ko
+    Translate: "\uCD08\uB85D \uC2E4\uD06C\uD587"
+  itemDescription:
+  - LanguageId: en
+    Translate: Add a top hat to your pet
+  - LanguageId: pt
+    Translate: "Adicione chap\xE9u em seu pet"
+  - LanguageId: zh
+    Translate: "\u7ED9\u4F60\u7684\u5BA0\u7269\u6234\u4E0A\u793C\u5E3D"
+  - LanguageId: ja
+    Translate: "\u30DA\u30C3\u30C8\u306B\u30B7\u30EB\u30AF\u30CF\u30C3\u30C8\u3092\u3064\u3051\u3088\u3046"
+  - LanguageId: ko
+    Translate: "\uBC18\uB824\uB3D9\uBB3C\uC5D0\uAC8C \uC2E4\uD06C\uD587\uC744 \uC50C\uC6CC\uBCF4\uC138\uC694"
+  currencyId: GO
+  itemPrice: 50
+  overridePetColor: 0
+  overrideColor: {r: 0.03773582, g: 0.03773582, b: 0.03773582, a: 1}
+  clothBuyType: 0
+  clothSlotType: accessories

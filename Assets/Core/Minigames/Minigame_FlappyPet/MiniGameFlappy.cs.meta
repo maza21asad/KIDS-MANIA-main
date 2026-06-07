@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 25d6fc76708e02d449c7e4d4e834581d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_FlappyPet/MiniGameFlappy.cs
+  uploadId: 754163

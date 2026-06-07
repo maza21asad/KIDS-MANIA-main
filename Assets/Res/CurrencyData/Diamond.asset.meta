@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: eab7e1bcc93312740ad430394a288f03
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/CurrencyData/Diamond.asset
+  uploadId: 754163

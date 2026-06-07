@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2e55cb947aa8c0439fe6724e17e5564, type: 3}
+  m_Name: EggPet
+  m_EditorClassIdentifier: 
+  petId: 1
+  petIcon: {fileID: 21300000, guid: 6c4d16c582ebb1d4da6289d8e950aca4, type: 3}
+  scale: {x: 1, y: 1, z: 1}
+  petName:
+  - LanguageId: en
+    Translate: Pet Egg 2D
+  - LanguageId: pt
+    Translate: Ovo Pet 2D
+  - LanguageId: zh
+    Translate: "2D\u5BA0\u7269\u86CB"
+  - LanguageId: ja
+    Translate: "\u30DA\u30C3\u30C8\u306E\u5375 2D"
+  - LanguageId: ko
+    Translate: "2D \uBC18\uB824\uB3D9\uBB3C \uC54C"
+  petDescription: []
+  petStats:
+    Health: 100
+    Energy: 100
+    Hunger: 100
+    Hygiene: 100
+    Humor: 100
+    BodyFat: 100
+  petModel: {fileID: 5662987566149605770, guid: 94da8237f06e74142815ca269606993c, type: 3}

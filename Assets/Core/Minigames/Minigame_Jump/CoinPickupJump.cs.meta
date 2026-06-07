@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 6c524ee0c77e3e947a5655a6b96b098e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Jump/CoinPickupJump.cs
+  uploadId: 754163

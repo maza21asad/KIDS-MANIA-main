@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b37a5206a85e15440865697e559cf2b3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Data/BonusItems/HorisontalRocketBonus.asset
+  uploadId: 754163

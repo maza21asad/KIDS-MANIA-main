@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 015959919a63044df90ce9d79d587937
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Fonts/CurseCasual/Credits.txt
+  uploadId: 754163

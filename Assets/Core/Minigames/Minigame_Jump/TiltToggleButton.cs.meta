@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 96603652f001e804ba698f5bc90afc2e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Jump/TiltToggleButton.cs
+  uploadId: 754163

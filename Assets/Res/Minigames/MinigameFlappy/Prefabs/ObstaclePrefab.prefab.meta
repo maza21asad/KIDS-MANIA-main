@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 87eccc0498536d44ba1d4753493a49f0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/MinigameFlappy/Prefabs/ObstaclePrefab.prefab
+  uploadId: 754163

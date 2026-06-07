@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cf705f6e002f6d646a558e61d5c3bc75
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/VFX/Shine/ShineComponents/Shine.anim
+  uploadId: 754163

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7154ad4a128f54ea3797ffe3bf7efa, type: 3}
+  m_Name: Stage 1
+  m_EditorClassIdentifier: 
+  minHeight: -3
+  maxHeight: 40
+  stageColor: {r: 0.8980392, g: 0.93333334, b: 0.74509805, a: 1}
+  platformPrefabs:
+  - {fileID: 2762250049278686760, guid: 7dedef88704dc04438564ea169062e15, type: 3}
+  - {fileID: 8603698819671144386, guid: ada5cfcf7c74a0c45b91b3a69c037bbc, type: 3}
+  coinPrefabs:
+  - {fileID: 2906739688226880588, guid: 9e2208522c7e01f458f57c8b004e0106, type: 3}
+  lineSpacing: 2.3
+  maxPlatformsPerLine: 1
+  coinSpawnChance: 0.5
+  minGold: 1
+  maxGold: 1

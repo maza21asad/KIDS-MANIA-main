@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2b3882daa9da3fb4c80c5d3841602334
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Pets/EggPet.asset
+  uploadId: 754163

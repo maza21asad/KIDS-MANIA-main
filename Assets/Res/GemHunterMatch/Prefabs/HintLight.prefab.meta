@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 761d00c63087d1f4b806eeca34a1625e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Prefabs/HintLight.prefab
+  uploadId: 754163

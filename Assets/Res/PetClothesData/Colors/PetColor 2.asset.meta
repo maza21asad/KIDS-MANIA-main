@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b785176979cc3bc4cbcc3fecdcb7bab4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/PetClothesData/Colors/PetColor 2.asset
+  uploadId: 754163

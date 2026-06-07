@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0b42c1b18b8e5244f8ae27741c15132b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Documentation/NewLevel.md
+  uploadId: 754163

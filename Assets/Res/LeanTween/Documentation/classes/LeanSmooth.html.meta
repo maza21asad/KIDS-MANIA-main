@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e988e3f0c183c44c29adbd5e82d6fd87
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/LeanTween/Documentation/classes/LeanSmooth.html
+  uploadId: 754163

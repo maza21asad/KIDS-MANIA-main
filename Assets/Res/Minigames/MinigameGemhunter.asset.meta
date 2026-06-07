@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dba21c164aa85d34293225d8285300b1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/MinigameGemhunter.asset
+  uploadId: 754163

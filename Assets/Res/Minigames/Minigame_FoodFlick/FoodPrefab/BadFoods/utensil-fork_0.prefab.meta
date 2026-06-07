@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3f20834fb533dfb46a82e837ec345a0e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/BadFoods/utensil-fork_0.prefab
+  uploadId: 754163

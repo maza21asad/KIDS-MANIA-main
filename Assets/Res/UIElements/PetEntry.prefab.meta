@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b71289ef2756d1b49abb96ef7d3bac0f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/UIElements/PetEntry.prefab
+  uploadId: 754163

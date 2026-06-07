@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8b1344833a4ed6242bdd76c75977c757
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_Jump/Platforms/Plat_Prefabs/Plat_Stone_1_Pref.prefab
+  uploadId: 754163

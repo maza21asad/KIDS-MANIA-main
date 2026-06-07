@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 30ab97e6fbed5c148b887ea91e6b0216
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Prefabs/BonusGems/SmallBomb.prefab
+  uploadId: 754163

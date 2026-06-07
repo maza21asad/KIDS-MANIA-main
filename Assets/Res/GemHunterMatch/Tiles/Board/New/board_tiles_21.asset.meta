@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 43b04d1d96e3e234183f43b9185e1dc9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Tiles/Board/New/board_tiles_21.asset
+  uploadId: 754163

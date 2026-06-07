@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2f499eb51442d584c8fbe1967c62e2fa
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Prefabs/HorizontalBonusVisual.prefab
+  uploadId: 754163

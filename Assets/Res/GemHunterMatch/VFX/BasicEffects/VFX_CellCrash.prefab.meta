@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f4f22f7bed44e2f4abeb41e8a2af3af6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/BasicEffects/VFX_CellCrash.prefab
+  uploadId: 754163

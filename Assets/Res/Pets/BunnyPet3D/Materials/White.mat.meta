@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5df084ff6265cde4fa4149bf46547fc2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Pets/BunnyPet3D/Materials/White.mat
+  uploadId: 754163

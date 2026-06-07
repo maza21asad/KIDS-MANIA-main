@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f7fc834b12ab1f499aa1b8615af77b0, type: 3}
+  m_Name: Diamond
+  m_EditorClassIdentifier: 
+  coinName: Diamond
+  coinID: DM
+  icon: {fileID: 7081165454689379139, guid: 662a0175f3153b54f997a02b47793d0a, type: 3}
+  initialAmount: 0
+  useMaxAmount: 0
+  maxAmount: 0
+  canExceedMaxValue: 0
+  isRechargeableCurrency: 0
+  rechargeableTimeScale: 0
+  rechargeableTime: 0
+  rechargeAmount: 0
+  RechargeWhileOffline: 0

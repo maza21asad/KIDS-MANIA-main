@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5746b96669ad5fd4abf7a068103e0047
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Pets/Cat/Anim/Jump_Cat.anim
+  uploadId: 754163

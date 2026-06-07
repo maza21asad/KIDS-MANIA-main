@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7ad7d152397dd88418f6ad937eab3285
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/BonusesEffects/VFX_BombRed.prefab
+  uploadId: 754163

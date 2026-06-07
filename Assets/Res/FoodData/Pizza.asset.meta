@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4efbdd1696f0e1d45b03e5d1277ec610
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/FoodData/Pizza.asset
+  uploadId: 754163

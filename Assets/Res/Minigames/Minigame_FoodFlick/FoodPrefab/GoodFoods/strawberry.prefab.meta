@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 630cbc680e6e58f45a511a582775e85d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/GoodFoods/strawberry.prefab
+  uploadId: 754163

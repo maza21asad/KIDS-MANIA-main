@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 52c2d2728506ae1469cd6b3f249e651b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/VFX/bubbles/Mat_BubbleVFX.mat
+  uploadId: 754163

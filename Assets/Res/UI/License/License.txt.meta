@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 27b17a0efc090e04b800b2f47982f39b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/UI/License/License.txt
+  uploadId: 754163

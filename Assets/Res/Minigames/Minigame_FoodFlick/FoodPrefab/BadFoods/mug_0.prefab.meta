@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 186e825da3a0bce4bb5c9ba23aa1be97
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/BadFoods/mug_0.prefab
+  uploadId: 754163

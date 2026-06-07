@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 41dc247f9762cc345896bccfa6ce9ec8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/GoodFoods/pear-half.prefab
+  uploadId: 754163

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 493428d40cefff744bff5a4771c0abdc
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_GemHunter/GameManagerBootstrap.cs
+  uploadId: 754163

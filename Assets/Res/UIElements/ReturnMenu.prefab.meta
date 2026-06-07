@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8eb7febd2b6e1b44dbf337a99d051318
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/UIElements/ReturnMenu.prefab
+  uploadId: 754163

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 96a6ab53ce096534198622dc93ec9690
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Monetization/UIFakePurchaseConfirm.cs
+  uploadId: 754163

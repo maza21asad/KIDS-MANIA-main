@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81cf5924917f8124181d6d158bc9924f, type: 3}
+  m_Name: Burger
+  m_EditorClassIdentifier: 
+  foodId: 2
+  foodIcon: {fileID: 21300000, guid: 2a2cce67594978f4dac9101b5b4d5df4, type: 3}
+  foodName:
+  - LanguageId: en
+    Translate: Burger
+  - LanguageId: pt
+    Translate: "Hamb\xFArguer"
+  - LanguageId: zh
+    Translate: "\u6C49\u5821"
+  - LanguageId: ja
+    Translate: "\u30CF\u30F3\u30D0\u30FC\u30AC\u30FC"
+  - LanguageId: ko
+    Translate: "\uD584\uBC84\uAC70"
+  foodDescription:
+  - LanguageId: en
+    Translate: Food for pets
+  - LanguageId: pt
+    Translate: Alimento para pets
+  - LanguageId: zh
+    Translate: "\u5BA0\u7269\u98DF\u54C1"
+  - LanguageId: ja
+    Translate: "\u30DA\u30C3\u30C8\u7528\u306E\u98DF\u3079\u7269"
+  - LanguageId: ko
+    Translate: "\uBC18\uB824\uB3D9\uBB3C\uC6A9 \uBA39\uC774"
+  currencyId: GO
+  price: 5
+  petStats:
+    Health: -1
+    Energy: 4
+    Hunger: 4
+    Hygiene: -2
+    Humor: 4
+    BodyFat: 3
+  preferences:
+  - petId: 0
+    preference: 2
+  - petId: 1
+    preference: 0
+  - petId: 2
+    preference: 1

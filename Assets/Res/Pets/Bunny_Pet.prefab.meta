@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4d0ec711bc9235348a9443ef7836d234
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Pets/Bunny_Pet.prefab
+  uploadId: 754163

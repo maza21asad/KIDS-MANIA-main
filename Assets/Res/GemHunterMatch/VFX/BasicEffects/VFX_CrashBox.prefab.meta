@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 23b89d4933186fe42b62461fed0dc73e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/BasicEffects/VFX_CrashBox.prefab
+  uploadId: 754163

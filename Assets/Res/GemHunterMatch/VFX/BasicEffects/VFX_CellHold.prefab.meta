@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0e57c286bfbf10045b66afa053c4ad34
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/BasicEffects/VFX_CellHold.prefab
+  uploadId: 754163

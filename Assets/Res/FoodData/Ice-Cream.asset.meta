@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2bf3a8ea101244e46ac278b9cd24cc74
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/FoodData/Ice-Cream.asset
+  uploadId: 754163

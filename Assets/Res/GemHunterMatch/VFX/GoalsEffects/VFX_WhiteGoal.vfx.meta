@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: da0e68f9b34b4e84ead1c6241dad760d
+VisualEffectImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/GoalsEffects/VFX_WhiteGoal.vfx
+  uploadId: 754163

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: da352b4bb02cee0408995e7f8fd2c5ee
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/GoodFoods/apple.prefab
+  uploadId: 754163

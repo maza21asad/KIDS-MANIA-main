@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 3114d73bc77b5cb48931a19474112ebb
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_FlappyPet/PipeSpawner.cs
+  uploadId: 754163

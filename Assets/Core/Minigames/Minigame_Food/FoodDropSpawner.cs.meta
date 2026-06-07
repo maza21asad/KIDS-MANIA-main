@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 2e8b65b30db76434eb801fa1efa57d82
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Food/FoodDropSpawner.cs
+  uploadId: 754163

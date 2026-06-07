@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 78aec700161c9ff41b5ee7ee3619303c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/FoodData/Strawberry.asset
+  uploadId: 754163

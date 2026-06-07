@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2f161acfab44b00439cdde69c9bb8b56
+VisualEffectImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/BasicEffects/VFX_CellHold_Distortion.vfx
+  uploadId: 754163

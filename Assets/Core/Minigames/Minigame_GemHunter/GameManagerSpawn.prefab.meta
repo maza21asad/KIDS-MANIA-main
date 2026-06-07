@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3834989752996ec4fa8ad14356b82fc9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_GemHunter/GameManagerSpawn.prefab
+  uploadId: 754163

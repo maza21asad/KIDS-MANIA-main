@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 94da8237f06e74142815ca269606993c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Pets/Egg_Pet.prefab
+  uploadId: 754163

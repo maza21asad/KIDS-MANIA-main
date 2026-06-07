@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4658d6f45ac1c984c87802aa1a1d50ff
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Pets/Cat/Anim/Hit_Cat.anim
+  uploadId: 754163

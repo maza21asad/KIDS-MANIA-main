@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 08009fa1aeb71774e8cf4f837907077a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/FoodData/Apple.asset
+  uploadId: 754163

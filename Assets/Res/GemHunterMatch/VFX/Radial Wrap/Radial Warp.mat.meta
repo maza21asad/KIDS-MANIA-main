@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d1eb0afabf2e04da3bfcc35c2c1ace73
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/Radial Wrap/Radial Warp.mat
+  uploadId: 754163

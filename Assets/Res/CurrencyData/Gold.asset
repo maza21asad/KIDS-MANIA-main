@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f7fc834b12ab1f499aa1b8615af77b0, type: 3}
+  m_Name: Gold
+  m_EditorClassIdentifier: 
+  coinName: Gold
+  coinID: GO
+  icon: {fileID: -4896193794315736398, guid: b5700173a2957b14bb0fbe71099b0861, type: 3}
+  initialAmount: 1000
+  useMaxAmount: 0
+  maxAmount: 0
+  canExceedMaxValue: 0
+  isRechargeableCurrency: 0
+  rechargeableTimeScale: 0
+  rechargeableTime: 0
+  rechargeAmount: 0
+  RechargeWhileOffline: 0

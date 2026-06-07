@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f3e47e37930ff8f48b693da87b4025c7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Prefabs/GemPurple.prefab
+  uploadId: 754163

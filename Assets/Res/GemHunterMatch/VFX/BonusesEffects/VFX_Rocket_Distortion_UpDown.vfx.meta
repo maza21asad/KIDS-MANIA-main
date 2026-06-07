@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 33d3f1ec295887741accb646e728c298
+VisualEffectImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/BonusesEffects/VFX_Rocket_Distortion_UpDown.vfx
+  uploadId: 754163

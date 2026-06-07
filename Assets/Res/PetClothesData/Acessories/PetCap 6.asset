@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eb4c45be2758fd4a931cf01ca2c5713, type: 3}
+  m_Name: PetCap 6
+  m_EditorClassIdentifier: 
+  itemId: Black_cap
+  itemIcon: {fileID: 3267007140831743742, guid: e75bbe69513b70f459cee17b2e94c152, type: 3}
+  itemName:
+  - LanguageId: en
+    Translate: Cap Black
+  - LanguageId: pt
+    Translate: "Bon\xE9 Preto"
+  - LanguageId: zh
+    Translate: "\u9ED1\u8272\u5E3D\u5B50"
+  - LanguageId: ja
+    Translate: "\u9ED2\u3044\u30AD\u30E3\u30C3\u30D7"
+  - LanguageId: ko
+    Translate: "\uAC80\uC815 \uCEA1"
+  itemDescription:
+  - LanguageId: en
+    Translate: Add a cap to your pet
+  - LanguageId: pt
+    Translate: "Adicione bon\xE9 em seu pet"
+  - LanguageId: zh
+    Translate: "\u7ED9\u4F60\u7684\u5BA0\u7269\u6234\u4E0A\u5E3D\u5B50"
+  - LanguageId: ja
+    Translate: "\u30DA\u30C3\u30C8\u306B\u30AD\u30E3\u30C3\u30D7\u3092\u3064\u3051\u3088\u3046"
+  - LanguageId: ko
+    Translate: "\uBC18\uB824\uB3D9\uBB3C\uC5D0\uAC8C \uCEA1\uC744 \uC50C\uC6CC\uBCF4\uC138\uC694"
+  currencyId: GO
+  itemPrice: 50
+  overridePetColor: 0
+  overrideColor: {r: 0.03773582, g: 0.03773582, b: 0.03773582, a: 1}
+  clothBuyType: 0
+  clothSlotType: accessories

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4882688455c6b57488ce0ae71fbacdd1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/FoodData/Tomato.asset
+  uploadId: 754163

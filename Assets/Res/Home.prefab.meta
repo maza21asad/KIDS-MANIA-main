@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 42581bde750bee6488260e2d784bf3b6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Home.prefab
+  uploadId: 754163

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a93c4edbf9202b64bacc5cb776169a1a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/DataManager/CryptoUtility.cs
+  uploadId: 754163

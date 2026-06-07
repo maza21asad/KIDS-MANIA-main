@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 052ca7a60860d604b96a82afa644af9e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Pets/BunnyPet3D/Materials/Main_Light.mat
+  uploadId: 754163

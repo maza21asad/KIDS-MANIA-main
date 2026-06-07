@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: d57a0eca814a14d4c98a63a5371a74fb
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Food/FoodPlayerController.cs
+  uploadId: 754163

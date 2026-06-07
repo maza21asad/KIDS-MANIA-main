@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1a88f32853689da4ab4184193b2587d2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/GoodFoods/cabbage.prefab
+  uploadId: 754163

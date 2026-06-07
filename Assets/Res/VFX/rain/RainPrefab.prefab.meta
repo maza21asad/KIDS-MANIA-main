@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 464e17373b218244a8e1e15fbdddc0ae
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/VFX/rain/RainPrefab.prefab
+  uploadId: 754163

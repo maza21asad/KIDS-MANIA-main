@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 693574af68d2e1a4fbd41a4b84d599a7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_FoodFlick/FoodPrefab/GoodFoods/pizza.prefab
+  uploadId: 754163

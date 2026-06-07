@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bb75f00d3821b2d4b99e11ba95c916c2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/MinigameFoodFlick.asset
+  uploadId: 754163

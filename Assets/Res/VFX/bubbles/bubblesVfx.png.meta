@@ -1,0 +1,432 @@
+fileFormatVersion: 2
+guid: cf55a0b49026bdc46b15a5e647e74973
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6869008503620635615
+    second: BubleVfx_0
+  - first:
+      213: -6036918839183429598
+    second: BubleVfx_1
+  - first:
+      213: -3915160319057783224
+    second: BubleVfx_2
+  - first:
+      213: 7057153003212530340
+    second: BubleVfx_3
+  - first:
+      213: 8226355029835956098
+    second: BubleVfx_4
+  - first:
+      213: -5451578852626939142
+    second: BubleVfx_5
+  - first:
+      213: 5209585176977183203
+    second: BubleVfx_6
+  - first:
+      213: 2478364544514725729
+    second: BubleVfx_7
+  - first:
+      213: -7206845472403523074
+    second: BubleVfx_8
+  - first:
+      213: -2507090079880353361
+    second: BubleVfx_9
+  - first:
+      213: -5294026819863130719
+    second: BubleVfx_10
+  - first:
+      213: -4064776432876016319
+    second: BubleVfx_11
+  - first:
+      213: -9170975332242379405
+    second: BubleVfx_12
+  - first:
+      213: 9025837210033978602
+    second: BubleVfx_13
+  - first:
+      213: -770682341989271377
+    second: BubleVfx_14
+  - first:
+      213: -2820997740417631191
+    second: BubleVfx_15
+  - first:
+      213: -6695352629110343057
+    second: BubleVfx_16
+  - first:
+      213: -6217580370399183500
+    second: BubleVfx_17
+  - first:
+      213: -7727406559904054958
+    second: BubleVfx_18
+  - first:
+      213: -4600666290673807536
+    second: BubleVfx_19
+  - first:
+      213: -3716974390422292820
+    second: BubleVfx_20
+  - first:
+      213: 2824556236309917649
+    second: BubleVfx_21
+  - first:
+      213: -7670281319167687256
+    second: BubleVfx_22
+  - first:
+      213: -973064765437640025
+    second: BubleVfx_23
+  - first:
+      213: 6351323543908170686
+    second: BubleVfx_24
+  - first:
+      213: -2301200157379812475
+    second: BubleVfx_25
+  - first:
+      213: 4541736605161635000
+    second: BubleVfx_26
+  - first:
+      213: 2176134783094631532
+    second: BubleVfx_27
+  - first:
+      213: 7586893122126517991
+    second: BubleVfx_28
+  - first:
+      213: -6351690504844902205
+    second: BubleVfx_29
+  - first:
+      213: -5908311001832040359
+    second: BubleVfx_30
+  - first:
+      213: -2043568854759215839
+    second: BubleVfx_31
+  - first:
+      213: -5297986583193234169
+    second: BubleVfx_32
+  - first:
+      213: 4221229381854278260
+    second: BubleVfx_33
+  - first:
+      213: -7150961397321881235
+    second: BubleVfx_34
+  - first:
+      213: 6275853068670314868
+    second: BubleVfx_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BubleVfx_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 196
+        width: 133
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e45bb656f3bd904186af221b8fc9c4e
+      internalID: 1322586189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BubleVfx_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 194
+        width: 133
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f1078bbae813748a3989175d215c23
+      internalID: -1492855444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BubleVfx_2
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 195
+        width: 133
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398cef2a1fe651145b4e7a7e9e740867
+      internalID: -1648280362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BubleVfx_3
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 198
+        width: 133
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09534035f41aa804d94ceafb987b9e88
+      internalID: -1940060481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BubleVfx_4
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 193
+        width: 155
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d2e3762c9aed384a838012b19b5a3bc
+      internalID: 1573048266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BubleVfx_5
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 183
+        width: 180
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01b1b855c5f67a449bebc6f5de8089d4
+      internalID: 1993927180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BubleVfx_6
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 173
+        width: 200
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72ff613aaad8d434ca6a399a2d652fed
+      internalID: -2115380049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 21125e48c6be42747a22881c859c7b2c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BubleVfx_0: 1322586189
+      BubleVfx_1: -1492855444
+      BubleVfx_2: -1648280362
+      BubleVfx_3: -1940060481
+      BubleVfx_4: 1573048266
+      BubleVfx_5: 1993927180
+      BubleVfx_6: -2115380049
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/VFX/bubbles/bubblesVfx.png
+  uploadId: 754163

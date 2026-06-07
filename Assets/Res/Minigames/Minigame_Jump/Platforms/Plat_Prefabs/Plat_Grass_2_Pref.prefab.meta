@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ada5cfcf7c74a0c45b91b3a69c037bbc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_Jump/Platforms/Plat_Prefabs/Plat_Grass_2_Pref.prefab
+  uploadId: 754163

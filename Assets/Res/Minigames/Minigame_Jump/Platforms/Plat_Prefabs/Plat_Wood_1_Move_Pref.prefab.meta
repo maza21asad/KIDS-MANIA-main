@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a2ad61e4eb05a3b448a0c8c370a933c0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/Minigame_Jump/Platforms/Plat_Prefabs/Plat_Wood_1_Move_Pref.prefab
+  uploadId: 754163

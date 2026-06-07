@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: db6aa25e7c6ca9a4fa417b5a9a21a852
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_Jump/CameraControllerJump.cs
+  uploadId: 754163

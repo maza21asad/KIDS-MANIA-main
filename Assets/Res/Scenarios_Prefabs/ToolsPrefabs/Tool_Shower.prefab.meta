@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 90f83debb0abdac449c50e5902248e11
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Scenarios_Prefabs/ToolsPrefabs/Tool_Shower.prefab
+  uploadId: 754163

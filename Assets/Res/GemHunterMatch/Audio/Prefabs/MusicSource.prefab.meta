@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 83e97c582b631bc4fa9c7dbf9f7c9aae
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Audio/Prefabs/MusicSource.prefab
+  uploadId: 754163

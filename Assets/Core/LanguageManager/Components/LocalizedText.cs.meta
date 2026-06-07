@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a2abeecaf0adee745b51ae7a6cb3d2e6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/LanguageManager/Components/LocalizedText.cs
+  uploadId: 754163

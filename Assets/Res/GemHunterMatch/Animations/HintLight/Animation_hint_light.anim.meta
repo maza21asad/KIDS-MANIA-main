@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c5c92dfd43804484fa795b6dc5b6e966
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Animations/HintLight/Animation_hint_light.anim
+  uploadId: 754163

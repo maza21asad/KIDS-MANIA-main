@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5ede18eda2f90ac428161f3fcb049a0b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Render/RenderFullHD.renderTexture
+  uploadId: 754163

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4960d08077980c04ab6dc5f0ff29e715
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Minigames/MinigameJump.asset
+  uploadId: 754163

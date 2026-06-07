@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 579e8e56ee517664fa16ef4a648a9617
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Scenarios_Prefabs/ToolsPrefabs/Tool_Soap.prefab
+  uploadId: 754163

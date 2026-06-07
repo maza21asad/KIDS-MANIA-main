@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54acb722315a71c468f9356ee2c066af, type: 3}
+  m_Name: PetRules
+  m_EditorClassIdentifier: 
+  statUpdateInterval: 2
+  timeScaleType: 2
+  statDecay:
+  - statId: Health
+    changeAmount: -1
+  - statId: Hunger
+    changeAmount: -2
+  - statId: Energy
+    changeAmount: -1
+  - statId: Hygiene
+    changeAmount: -1
+  moodConditions:
+  - moodId: very_happy
+    priority: 9
+    conditions:
+    - statId: Health
+      threshold: 0.8
+      invert: 1
+    - statId: Hunger
+      threshold: 0.8
+      invert: 1
+    - statId: Energy
+      threshold: 0.8
+      invert: 1
+    - statId: Humor
+      threshold: 0.8
+      invert: 1
+    useAndLogic: 1
+  - moodId: happy
+    priority: 8
+    conditions:
+    - statId: Health
+      threshold: 0.6
+      invert: 1
+    - statId: Hunger
+      threshold: 0.6
+      invert: 1
+    - statId: Energy
+      threshold: 0.6
+      invert: 1
+    - statId: Humor
+      threshold: 0.6
+      invert: 1
+    useAndLogic: 1
+  - moodId: neutral
+    priority: 7
+    conditions:
+    - statId: Health
+      threshold: 0.4
+      invert: 1
+    - statId: Hunger
+      threshold: 0.4
+      invert: 1
+    - statId: Energy
+      threshold: 0.4
+      invert: 1
+    - statId: Humor
+      threshold: 0.4
+      invert: 1
+    useAndLogic: 1
+  - moodId: sad
+    priority: 6
+    conditions:
+    - statId: Health
+      threshold: 0.2
+      invert: 1
+    - statId: Hunger
+      threshold: 0.2
+      invert: 1
+    - statId: Energy
+      threshold: 0.2
+      invert: 1
+    - statId: Humor
+      threshold: 0.2
+      invert: 1
+    useAndLogic: 1
+  - moodId: very_sad
+    priority: 5
+    conditions:
+    - statId: Health
+      threshold: 0
+      invert: 1
+    - statId: Hunger
+      threshold: 0
+      invert: 1
+    - statId: Energy
+      threshold: 0
+      invert: 1
+    - statId: Humor
+      threshold: 0
+      invert: 1
+    useAndLogic: 1

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b3bac00901ecce0418a9c68f8e0efb45
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/Minigames/Minigame_FlappyPet/PipeMoveLeft.cs
+  uploadId: 754163

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6dbad71128c317c4885b81c4b055d670
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Pets/Cat/Cat_Anim_Controller.controller
+  uploadId: 754163

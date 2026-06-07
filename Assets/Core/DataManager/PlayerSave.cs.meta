@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: dd208263f06ac2f449ed4175fb45ca71
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Core/DataManager/PlayerSave.cs
+  uploadId: 754163

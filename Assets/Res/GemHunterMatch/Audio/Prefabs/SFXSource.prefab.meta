@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 36b555ce632753044b933f4b2e09e9fa
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/Audio/Prefabs/SFXSource.prefab
+  uploadId: 754163

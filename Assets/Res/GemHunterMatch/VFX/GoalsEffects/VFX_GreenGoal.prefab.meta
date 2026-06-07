@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 716ca18a663fb494aa239f97384a2564
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/GoalsEffects/VFX_GreenGoal.prefab
+  uploadId: 754163

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f5edb59502edda84bbc6da681ef8784b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/Pets/Cat/Anim/Celebrate_Cat.anim
+  uploadId: 754163

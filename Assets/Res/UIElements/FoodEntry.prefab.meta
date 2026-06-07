@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 171cede2c590a504a85016d92a6c7dd4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/UIElements/FoodEntry.prefab
+  uploadId: 754163

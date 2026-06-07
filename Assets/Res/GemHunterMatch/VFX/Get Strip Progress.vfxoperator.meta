@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: de69ec584e85cdb47b5d461406c39193
+VisualEffectImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318466
+  packageName: Virtual Pet Game Template
+  packageVersion: 1.0
+  assetPath: Assets/PetCare/Res/GemHunterMatch/VFX/Get Strip Progress.vfxoperator
+  uploadId: 754163
